@@ -1,0 +1,9 @@
+README.md
+solve.py
+docker-compose.yml
+run.sh
+flag.txt
+.github/
+.gitignore
+__pycache__/
+*.pyc
